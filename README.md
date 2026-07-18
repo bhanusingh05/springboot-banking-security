@@ -1,12 +1,21 @@
 
 # springboot-banking-security
 
-Banking API with security configuration and protected endpoints.
+Secure banking API demonstrating authenticated account access and transaction audit.
 
-## Features
-- Spring Boot REST API
-- Sample endpoint for project demonstration
-- Ready to extend with modern Java back-end features
+## Highlights
+- Spring Security with HTTP Basic authentication
+- Protected banking endpoints for account details and recent transactions
+- Sample in-memory user with role-based access
+
+## Endpoints
+- `GET /api/accounts`
+- `GET /api/accounts/{id}`
+- `GET /api/accounts/transactions`
+
+## Credentials
+- `username`: customer
+- `password`: SecurePass123
 
 ## Run
 ```bash
